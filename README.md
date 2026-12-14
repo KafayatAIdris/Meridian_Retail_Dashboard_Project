@@ -51,4 +51,4 @@ The business manager wanted to know:
 ## Files
 
 - [Excel workbook](meridian_retail.xlsx)
-- [Dashboard PDF](dashboard.pdf)
+- [Dashboard PDF](mrdashboard.pdf)
