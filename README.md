@@ -34,7 +34,7 @@ The business manager wanted to know:
 - **Months:** October's revenue is N1,097,230 (11.63%) while March's revenue is N564,240 (5.98%)
 - **Customer_Segment:** Corporations generated N3,262,820 (34.60%), Individuals generated N3,077,890 (32.64%).
 - **State:** Lagos generates N2,879,060 in revenue and N973,860 in Gross Profits. Abuja (FCT) generated N697,895 in revenue and N239,795 in Gross profits.
-- **Product_Category** Electronics generated 41.97% of the total revenue (N3,957,625), while Personal Care generates 9.61% of the total revenue (N906,273).
+- **Product_Category:** Electronics generated 41.97% of the total revenue (N3,957,625), while Personal Care generates 9.61% of the total revenue (N906,273).
 
 ## Recommendations
 
